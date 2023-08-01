@@ -1,5 +1,5 @@
 
-<a href="javascript:alert()" onerror="javascript:alert(11)">aa</a>
+<a href="//javascript:alert()" onerror="javascript:alert(11)">aa</a>
 <img src="https://google.com" onload="alert(11)">
 
 <input type="text">
